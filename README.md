@@ -2,7 +2,9 @@
 
 A Streamlit web app that compares a PDF resume with a job description, shows how many of the required skills the resume covers, and lists the missing ones.
 
-![Result screen](screenshots/result.png)
+![Input screen](screenshots/Screenshot%202026-12-26%20201438.png)
+
+![Result screen](screenshots/Screenshot%202026-12-26%20201452.png)
 
 ## 🎯 Features
 - Upload a resume in PDF format
